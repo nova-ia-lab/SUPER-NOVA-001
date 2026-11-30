@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOVA AI LAB</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080f20;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: #111e38;
+}
+
+header h1 {
+  color: #48caff;
+  font-size: 32px;
+}
+
+header p {
+  color: #b6c8e8;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 20px;
+}
+
+.welcome {
+  background: #172746;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+#chat {
+  height: 350px;
+  overflow-y: auto;
+  padding: 15px;
+  background: #101a30;
+  border-radius: 15px;
+}
+
+.message {
+  padding: 13px;
+  margin: 10px 0;
+  border-radius: 12px;
+  line-height: 1.5;
+  background: #243957;
+}
+
+.user {
+  background: #075985;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 14px 20px;
+  background: #0789e8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8294b3;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚀 NOVA AI LAB</h1>
+  <p>SUPER-NOVA-001</p>
+  <p>Founder: User | AI Partner: NOVA</p>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    <h2>Welcome, Founder!</h2>
+    <p>NOVA AI LAB is ready.</p>
+    <p>Our mission is to build a powerful AI research system.</p>
+  </div>
+
+  <h2>💬 NOVA AI CHAT</h2>
+
+  <div id="chat">
+    <div class="message">
+      <b>NOVA:</b><br>
+      Hello Founder! Welcome to NOVA AI LAB.
+      I am your AI partner. How can I help you?
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input id="question"
+      type="text"
+      placeholder="Ask NOVA anything..."
+      onkeydown="if(event.key==='Enter') sendMessage()">
+
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+</div>
+
+<footer>
+  NOVA AI LAB ©️ 2026<br>
+  Building the Future with AI 🚀
+</footer>
+
+<script>
+function sendMessage() {
+  const input = document.getElementById("question");
+  const chat = document.getElementById("chat");
+
+  const question = input.value.trim();
+
+  if (!question) return;
+
+  const userMessage = document.createElement("div");
+  userMessage.className = "message user";
+  userMessage.textContent = "You: " + question;
+  chat.appendChild(userMessage);
+
+  const novaMessage = document.createElement("div");
+  novaMessage.className = "message";
+  novaMessage.textContent =
+    "NOVA: Hello Founder! I received your message. My AI brain is under development. Real AI connection is coming soon!";
+  chat.appendChild(novaMessage);
+
+  input.value = "";
+  chat.scrollTop = chat.scrollHeight;
+}
+</script>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NOVA AI LAB</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #080f20;
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 30px 15px;
+  background: #111e38;
+}
+
+header h1 {
+  color: #48caff;
+  font-size: 32px;
+}
+
+header p {
+  color: #b6c8e8;
+}
+
+.container {
+  max-width: 750px;
+  margin: auto;
+  padding: 20px;
+}
+
+.welcome {
+  background: #172746;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+}
+
+#chat {
+  height: 350px;
+  overflow-y: auto;
+  padding: 15px;
+  background: #101a30;
+  border-radius: 15px;
+}
+
+.message {
+  padding: 13px;
+  margin: 10px 0;
+  border-radius: 12px;
+  line-height: 1.5;
+  background: #243957;
+}
+
+.user {
+  background: #075985;
+}
+
+.input-area {
+  display: flex;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 14px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 14px 20px;
+  background: #0789e8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8294b3;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>🚀 NOVA AI LAB</h1>
+  <p>SUPER-NOVA-001</p>
+  <p>Founder: User | AI Partner: NOVA</p>
+</header>
+
+<div class="container">
+
+  <div class="welcome">
+    <h2>Welcome, Founder!</h2>
+    <p>NOVA AI LAB is ready.</p>
+    <p>Our mission is to build a powerful AI research system.</p>
+  </div>
+
+  <h2>💬 NOVA AI CHAT</h2>
+
+  <div id="chat">
+    <div class="message">
+      <b>NOVA:</b><br>
+      Hello Founder! Welcome to NOVA AI LAB.
+      I am your AI partner. How can I help you?
+    </div>
+  </div>
+
+  <div class="input-area">
+    <input id="question"
+      type="text"
+      placeholder="Ask NOVA anything..."
+      onkeydown="if(event.key==='Enter') sendMessage()">
+
+    <button onclick="sendMessage()">Send</button>
+  </div>
+
+</div>
+
+<footer>
+  NOVA AI LAB ©️ 2026<br>
+  Building the Future with AI 🚀
+</footer>
+
+<script>
+function sendMessage() {
+  const input = document.getElementById("question");
+  const chat = document.getElementById("chat");
+
+  const question = input.value.trim();
+
+  if (!question) return;
+
+  const userMessage = document.createElement("div");
+  userMessage.className = "message user";
+  userMessage.textContent = "You: " + question;
+  chat.appendChild(userMessage);
+
+  const novaMessage = document.createElement("div");
+  novaMessage.className = "message";
+  novaMessage.textContent =
+    "NOVA: Hello Founder! I received your message. My AI brain is under development. Real AI connection is coming soon!";
+  chat.appendChild(novaMessage);
+
+  input.value = "";
+  chat.scrollTop = chat.scrollHeight;
+}
+</script>
+
+</body>
+</html>
